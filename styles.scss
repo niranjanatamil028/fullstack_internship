@@ -1,0 +1,40 @@
+$mainColor: #ff4d88; // example primary color
+
+body {
+  background-image: url('backs1.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  color: black;
+  padding: 50px;
+
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .tips-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+
+    .tips-box {
+      width: 45%;
+
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-bottom: 10px;
+      }
+
+      p {
+        margin: 5px 0;
+        opacity: 0;
+        transition: opacity 0.3s ease-in;
+      }
+    }
+  }
+}

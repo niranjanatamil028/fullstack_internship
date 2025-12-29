@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkinSense Form</title>
+    <script src="task6.js"></script>
+    <style>
+        body {
+            background-image: url('backs1.jpg'); /* same background as other tasks */
+            background-size: cover;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-style: italic;
+            padding: 50px;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            width: 50%;
+            margin: auto;
+            background-color: rgba(255,255,255,0.8);
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Skin Analysis Form</h2>
+
+<form onsubmit="return validateForm()">
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="email" id="email"><br><br>
+    Skin Type:
+    <select id="skin">
+        <option value="">Select</option>
+        <option>Oily</option>
+        <option>Dry</option>
+        <option>Combination</option>
+    </select><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>

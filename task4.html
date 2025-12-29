@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkinSense Tips</title>
+    <script src="task4.js" defer></script>
+    <style>
+        body {
+            background-image: url('backs1.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif; /* old font */
+            font-weight: bold;
+            font-style: italic;
+            padding: 50px;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .tips-box {
+            width: 45%;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .tips-box p {
+            margin: 5px 0;
+            opacity: 0;
+            transition: opacity 0.5s ease-in;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Skincare and Haircare Tips</h2>
+
+<div class="container">
+    <div class="tips-box" id="skinTipsBox">
+        <button onclick="showSkinTips()">Show Skin Tips</button>
+        <div id="skinTipsContainer"></div>
+    </div>
+
+    <div class="tips-box" id="hairTipsBox">
+        <button onclick="showHairTips()">Show Hair Tips</button>
+        <div id="hairTipsContainer"></div>
+    </div>
+</div>
+
+</body>
+</html>
